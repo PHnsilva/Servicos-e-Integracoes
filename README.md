@@ -1,3 +1,4 @@
+<!-- repoatlas:generated-collection:start -->
 # 🔌 Serviços e Integrações
 
 Projetos públicos organizados por finalidade e participação.
@@ -15,3 +16,4 @@ Serviço independente de notificações Web Push para aplicações consumidoras.
 ### 📐 [SlothGeo](https://github.com/PHnsilva/SlothGeo) [![PHnsilva/SlothGeo](https://img.shields.io/badge/GitHub-PHnsilva%2FSlothGeo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/SlothGeo) · 👤 Individual
 
 API planejada para análise geométrica de terrenos com ferramentas geoespaciais e o agente de Cálculo.
+<!-- repoatlas:generated-collection:end -->
