@@ -2,21 +2,14 @@
 
 ## 🌐 APIs e serviços reutilizáveis
 
-### 🛍️ SlothBridge
+### 🛍️ [SlothBridge](https://github.com/PHnsilva/SlothBridge) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/SlothBridge)
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/SlothBridge)
+API para integrar marketplaces e sincronizar vendas entre sistemas.
 
-API para integrar marketplaces e sincronizar vendas entre diferentes sistemas.
+### 🔔 [SlothSignal](https://github.com/PHnsilva/SlothSignal) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/SlothSignal)
 
-### 🔔 SlothSignal
+Serviço independente de notificações Web Push para aplicações consumidoras.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/SlothSignal)
+### 📐 [SlothGeo](https://github.com/PHnsilva/SlothGeo) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/SlothGeo)
 
-Serviço Web Push independente para aplicações consumidoras.
-
-### 📐 SlothGeo
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/SlothGeo)
-
-API planejada para análise geométrica de terrenos com ferramentas geoespaciais e agente de Cálculo.
-
+API planejada para análise geométrica de terrenos com ferramentas geoespaciais e o agente de Cálculo.
